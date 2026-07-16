@@ -15,6 +15,15 @@ my case in ~/.xinitrc:
 
 https://st.suckless.org/patches/alpha/
 
+2. change alpha - A patch that allows for updating terminal transparency natively.
+        
+With hotkeys you can change opacity of the background:
+        MOD + [ - Decrease opacity
+        MOD + } - Increase opacity
+        MOD + ] - Reset opacity
+
+https://st.suckless.org/patches/changealpha/
+
 
 Requirements
 ------------
