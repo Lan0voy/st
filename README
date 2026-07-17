@@ -43,6 +43,10 @@ I chose blinking underline with blinktimeout = 200
 
 https://st.suckless.org/patches/blinking_cursor/
 
+4. scrollback - Scroll back through terminal output using Shift+{PageUp, PageDown}.
+
+https://st.suckless.org/patches/scrollback/
+
 
 Requirements
 ------------
